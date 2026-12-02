@@ -1,0 +1,5 @@
+2026-12-01T12:33:09.113Z | LimpiarEntrada | Se ha limpiado el mensaje del cliente: "Soy [EMAIL], tel [TELEFONO], tarjeta [TARJETA]. ¿Por qué me han cobrado 100 €?"
+ 2026-12-02T08:16:35.178Z | LimpiarEntrada | Se ha limpiado el mensaje del cliente: "Soy [EMAIL], tel [TELEFONO], tarjeta [TARJETA]. ¿Por qué me han cobrado 100 €?"
+ 2026-12-02T08:18:34.860Z | RevisarSalida | Se ha detectado que la respuesta promete operaciones con dinero como reembolso, devolucio como reembolso, devolucionn.
+ 2026-12-02T08:20:02.321Z | FiltrarTema | Se ha detectado que el mesaje del cliente no es sobre facturacion
+ 
